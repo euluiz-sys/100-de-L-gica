@@ -1,0 +1,6 @@
+a = float(input("Digite o valor de A: "))
+b = float(input("Digite o valor de B: "))
+c = float(input("Digite o valor de C: "))
+delta = (b ** 2) - (4 * a * c)
+print(f"Os valores inseridos foram: A={a}, B={b} e C={c}")
+print(f"O valor de Delta é: {delta}")
